@@ -1,0 +1,38 @@
+[
+    {
+        "label": "{",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "{",
+        "description": "{",
+        "detail": "{",
+        "documentation": {}
+    },
+    {
+        "label": "reactLogo",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "reactLogo",
+        "description": "reactLogo",
+        "detail": "reactLogo",
+        "documentation": {}
+    },
+    {
+        "label": "viteLogo",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "viteLogo",
+        "description": "viteLogo",
+        "detail": "viteLogo",
+        "documentation": {}
+    },
+    {
+        "label": "'./App.css'",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "'..App.css'",
+        "description": "'..App.css'",
+        "detail": "'..App.css'",
+        "documentation": {}
+    }
+]

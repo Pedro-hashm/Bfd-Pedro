@@ -3,5 +3,5 @@ function mostrarMensagem() {
     let nome = 'pedro'
     let hobby = 'desenvolver aplicações'
     mensagem.textContent = `oi meu nome é ${nome}, e eu gosto de ${hobby}`
-    alert('alerta')
+    alert('Botão Clicado!')
 }
